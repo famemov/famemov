@@ -10,7 +10,7 @@
 
 ## 🚀 About Me
 
-- 🎓 1st-year **Software Engineering** student, 19 y.o.
+- 🎓 2nd-year **Software Engineering** student, 20 y.o.
 - 💻 Focused on becoming a strong **backend developer**
 - 🧠 Currently learning **Java** and backend fundamentals
 - ⚡ Previously worked with **Python** — still my favorite for problem solving
