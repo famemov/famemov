@@ -1,8 +1,4 @@
 <p align="center">
-  <img src="./assets/banner-green.png" alt="famemov banner" width="100%" />
-</p>
-
-<p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=24&duration=3000&pause=1000&color=39FF14&center=true&vCenter=true&width=800&lines=Backend+Developer+in+Progress;Software+Engineering+Student;Building+real+projects+step+by+step;Code.+Build.+Improve.+Repeat." alt="Typing SVG" />
 </p>
 
@@ -28,18 +24,6 @@ Languages
 Tools
 <p> <img src="https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=39FF14" /> <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=39FF14" /> <img src="https://img.shields.io/badge/IntelliJ_IDEA-111111?style=for-the-badge&logo=intellijidea&logoColor=39FF14" /> <img src="https://img.shields.io/badge/VS_Code-111111?style=for-the-badge&logo=visualstudiocode&logoColor=39FF14" /> </p>
 
- ---
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=famemov&show_icons=true&hide_border=true&bg_color=0d1117&title_color=39ff14&icon_color=39ff14&text_color=c9d1d9&border_radius=10" />
-</p>
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=famemov&layout=compact&hide_border=true&bg_color=0d1117&title_color=39ff14&text_color=c9d1d9&border_radius=10" />
-</p>
- 
  ---
 
 ## 🔥 Contribution Streak
